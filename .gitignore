@@ -1,0 +1,22 @@
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# files
+Lecture Articles MLAIM.pdf
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env/
+
+# VS Code
+.vscode/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
